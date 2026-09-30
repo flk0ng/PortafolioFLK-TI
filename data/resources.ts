@@ -1,0 +1,81 @@
+import type { ExternalResource } from "@/data/types";
+
+export const resources: ExternalResource[] = [
+  {
+    id: "reicon",
+    name: "Reicon",
+    description: "Biblioteca open source de iconos para diseño y desarrollo.",
+    href: "https://reicon.dev/",
+    category: "Iconos",
+  },
+  {
+    id: "svgl",
+    name: "SVGL",
+    description: "Colección de logos en SVG para interfaces y documentación.",
+    href: "https://svgl.app/",
+    category: "Diseño",
+  },
+  {
+    id: "callmebot",
+    name: "CallMeBot",
+    description: "API gratuita para enviar mensajes de texto por WhatsApp.",
+    href: "https://www.callmebot.com/blog/free-api-whatsapp-messages/",
+    category: "Integración",
+  },
+  {
+    id: "pdfx",
+    name: "PDFx",
+    description: "Componentes React para generar PDF, con tema y CLI.",
+    href: "https://getpdfx.dev/docs",
+    category: "Desarrollo",
+  },
+  {
+    id: "namethatui",
+    name: "NameThatUI",
+    description: "Diccionario visual para nombrar elementos de interfaz.",
+    href: "https://namethatui.com/",
+    category: "UI",
+  },
+  {
+    id: "voicestudio",
+    name: "VoiceStudio",
+    description: "Estudio local y open source de voz, clonación y doblaje.",
+    href: "https://voicestudio.sh/",
+    category: "Multimedia",
+  },
+  {
+    id: "react-bits",
+    name: "React Bits",
+    description: "Componentes animados de React, en la escala micro.",
+    href: "https://reactbits.dev/c/micro",
+    category: "UI",
+  },
+  {
+    id: "fijate",
+    name: "Fíjate Tools",
+    description: "Suite de utilidades web gratuitas que se ejecutan en el navegador.",
+    href: "https://fijate.com/tools/",
+    category: "Utilidades",
+  },
+  {
+    id: "squoosh",
+    name: "Squoosh",
+    description: "Compresión de imágenes en el dispositivo, sin subir el archivo.",
+    href: "https://squoosh.app",
+    category: "Imagen",
+  },
+  {
+    id: "excalidraw",
+    name: "Excalidraw",
+    description: "Pizarra para bocetos y diagramas a mano alzada.",
+    href: "https://excalidraw.com",
+    category: "Diagramas",
+  },
+  {
+    id: "diagrams",
+    name: "diagrams.net",
+    description: "Editor de flujogramas, UML y diagramas técnicos.",
+    href: "https://app.diagrams.net/",
+    category: "Diagramas",
+  },
+];
