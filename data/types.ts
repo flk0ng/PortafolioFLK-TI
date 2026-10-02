@@ -18,6 +18,7 @@ export type Project = {
   year: string;
   preview: ProjectPreview;
   image?: string;
+  images?: string[];
   placeholder: boolean;
 };
 
